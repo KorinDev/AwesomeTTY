@@ -11,6 +11,8 @@ A set of AWESOME TTY/CLI/TUI tools.
 
 ## Terminal
 - Bash
+- TealDeer [TLDR / MAN command]
 
 ## Games
 - nsnake [Snake in TTY]
+- mednafen [Multi System Emulator with FB support.]
